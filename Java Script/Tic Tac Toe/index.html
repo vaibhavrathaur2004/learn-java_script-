@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .col{
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            display: flex ;
+            font-size: 4.5rem;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+        .row{
+            display: flex;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="grid">
+
+            <div class="row">
+                <div id="0" onclick="handelechance(this)"   class="col"></div>
+                <div id="1" onclick="handelechance(this)"   class="col"></div>
+                <div id="2" onclick="handelechance(this)"   class="col"></div>
+            </div>
+            <div class="row">
+                <div id="3" onclick="handelechance(this)"   class="col"></div>
+                <div id="4" onclick="handelechance(this)"   class="col"></div>
+                <div id="5" onclick="handelechance(this)"   class="col"></div>
+            </div>
+            <div class="row">
+                <div id="6" onclick="handelechance(this)"   class="col"></div>
+                <div id="7" onclick="handelechance(this)"   class="col"></div>
+                <div id="8" onclick="handelechance(this)"   class="col"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
