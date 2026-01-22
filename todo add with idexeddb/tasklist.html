@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Todo Form</title>
+</head>
+
+<body>
+
+  <h2>Todo Form</h2>
+
+  <div id="todoForm">
+    <div>
+      <label>Title:</label><br>
+      <input type="text" id="title" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Description:</label><br>
+      <textarea id="description" required></textarea>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Due Date:</label><br>
+      <input type="date" id="dueDate" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Priority:</label><br>
+      <input type="radio" name="priority" id="low" value="Low">
+      <label for="low">Low</label>
+      <input type="radio" name="priority" id="medium" value="Medium">
+      <label for="medium">Medium</label>
+      <input type="radio" name="priority" id="high" value="High">
+      <label for="high">High</label>
+    </div>
+
+    <br>
+
+    <button onclick="createData()" type="submit">Save Todo</button>
+  </div>
+
+  <br>
+  <br>
+  <a href="index.html"> view task</a>
+
+ 
+  <script src="script.js"></script>
+</body>
+
+</html>

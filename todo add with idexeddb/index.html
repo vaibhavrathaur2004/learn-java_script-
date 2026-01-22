@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .pending {
+            color: red;
+            font-weight: bold;
+        }
+
+        .completed {
+            color: green;
+            font-weight: bold;
+        }
+        .modal {
+            display: none;
+            flex-direction: column;
+            position: fixed;
+            width: 200px;
+            margin-left: 200px;
+            inset: 0;
+            background: rgba(0,0,0,0.4);
+            justify-content: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>id</th>
+                    <th>title</th>
+                    <th>description</th>
+                    <th>priority</th>
+                    <th>status</th>
+                    <th>complete</th>
+                    <th>edit</th>
+                    <th>delete</th>
+                </tr>
+            </thead>
+            <tbody class="tbody">
+            </tbody>
+        </table>
+    </div>
+
+    <div id="modal" class="modal">
+        <button id="closeBtn">
+            cancle
+        </button>
+    <div>
+      <label>Title:</label><br>
+      <input type="text" id="title" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Description:</label><br>
+      <textarea id="description" required></textarea>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Due Date:</label><br>
+      <input type="date" id="dueDate" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Priority:</label><br>
+      <input type="radio" name="priority" id="low" value="Low">
+      <label for="low">Low</label>
+      <input type="radio" name="priority" id="medium" value="Medium">
+      <label for="medium">Medium</label>
+      <input type="radio" name="priority" id="high" value="High">
+      <label for="high">High</label>
+    </div>
+
+    <br>
+
+    <button onclick="createData()" type="submit">Save Todo</button>
+    </div>
+
+    <br>
+    <br>
+    <button id="openbtn"> ad</button>
+   
+    <script src="script.js"></script>
+</body>
+
+</html>
